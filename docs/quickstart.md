@@ -5,8 +5,8 @@ Run MoneyPrinter locally with an Ollama model.
 ## 1) Clone repository
 
 ```bash
-git clone https://github.com/sergioxdev1/moneyxprinter-v1.git
-cd moneyxprinter-v1
+git clone https://github.com/sergioxdev1/x-moneyprinter.git
+cd x-moneyprinter
 ```
 
 ## 2) Quick setup (recommended)
