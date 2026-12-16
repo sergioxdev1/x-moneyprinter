@@ -1,6 +1,6 @@
 # X Money Printer - Beta.0.1
 
-[English](#english-version) · [Versión en español](#version-en-espanol)
+[Versión en español](#version-en-espanol)
 
 <a id="english-version"></a>
 
