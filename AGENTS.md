@@ -1,11 +1,14 @@
-# AGENTS Guide for Money X Printer
+# AGENTS Guide for X Money Printer
 
 ## Required contribution workflow
 
-- User-owned repository: https://github.com/sergioxdev1/moneyxprinter-v1.
+- User-owned repository: https://github.com/sergioxdev1/x-moneyprinter.
+- README title: `X Money Printer - Beta.0.1`; keep English first and a complete Spanish section with language links.
+- This is an independent open-source Pixcomp app, outside Pixcomp Open Suite.
 - Always work on a feature branch and open a pull request for the owner's approval.
 - Never push implementation changes directly to main, merge a PR, or enable auto-merge.
-- Keep the original MIT license and FujiwaraChoki attribution.
+- Original project contributions use MPL-2.0 in LICENSE, matching X Note. See NOTICE.md.
+- Preserve the inherited MIT license verbatim in LICENSES/MoneyPrinter-MIT.txt and retain FujiwaraChoki attribution.
 - Never commit .env files, credentials, local databases, models, virtual environments,
   generated videos, or execution logs.
 - UI palette lives in Frontend/styles.css: yellow #F4FF39, green #7DFF91,
